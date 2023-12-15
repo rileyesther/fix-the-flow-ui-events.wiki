@@ -39,6 +39,8 @@ Bij de implementatie van deze events wordt `addEventListener` gebruikt op het re
 document.addEventListener('keydown', handleKeyDown, false);
 document.addEventListener('keypress', handleKeyPress, false);
 document.addEventListener('keyup', handleKeyUp, false);
+```
+
 
 ## Diepgaand Begrip van Mouse Events
 
